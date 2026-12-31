@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Buildcord is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://buildcord.dev/
+Buildcord provides a no‑code visual platform for building Discord bots. Users can design bot flows with a canvas, adding slash commands, server events, schedules, embeds, buttons and forms without writing code. Buildcord hosts and runs the bots, offering free and paid plans with limits on bots, events and AI‑assisted features. The service targets server owners, moderators, community teams and developers seeking rapid bot creation and deployment.
+
+**Areas:** Company · Bot · No-code · Discord · Automation · Platform
+
+## Buildcord on APIs.io
+
+Everything profiled for Buildcord is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/buildcord-dev/](https://apis.io/providers/buildcord-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Buildcord API](https://apis.io/apis/buildcord-dev/buildcord-api/) — Public API for Buildcord as documented in the API reference.
+- [Buildcord API](https://apis.io/apis/buildcord-dev/buildcord-dev-api/) — Buildcord API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-31); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostV1HooksBotFlowRequest](https://apis.io/schemas/buildcord-dev/buildcord-dev-post-v1-hooks-bot-flow-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Buildcord Dev Context](https://apis.io/jsonld/buildcord-dev/buildcord-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Buildcord API Rules](https://apis.io/rules/buildcord-dev/buildcord-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Buildcord Domain Security](https://apis.io/security/buildcord-dev/buildcord-dev-domain-security/)
+- [Buildcord Vulnerability Disclosure](https://apis.io/security/buildcord-dev/buildcord-dev-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Buildcord Plans Pricing](https://apis.io/plans/buildcord-dev/buildcord-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://buildcord.dev/)
+- [Documentation](https://docs.buildcord.dev/)
+- [Getting started](https://docs.buildcord.dev/quickstart)
+- [API reference](https://docs.buildcord.dev/reference/api/)
+- [Pricing](https://buildcord.dev/pricing/)
+- [Support](https://buildcord.dev/solutions/support/)
+- [Changelog](https://docs.buildcord.dev/changelog/)
+- [Security](https://buildcord.dev/security)
+- [Terms of service](https://buildcord.dev/terms)
+- [Privacy policy](https://buildcord.dev/privacy)
+- [GitHub](https://github.com/buildcord-dev)
+
+## API Evangelist rating
+
+**Kin Score 54.6** — strong · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 52.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 41.9 |
+| Access clarity | 48.5 |
+
+**Agent readiness 36.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bound |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 33.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/buildcord-dev/](https://apis.io/providers/buildcord-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Buildcord: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/buildcord-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
